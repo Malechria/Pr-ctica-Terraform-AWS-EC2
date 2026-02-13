@@ -1,0 +1,20 @@
+# --- Archivos de Terraform que NO deben subirse ---
+
+# El directorio donde se descargan los plugins (pesa mucho y es basura local)
+.terraform/
+
+# El archivo de estado (¡MUY IMPORTANTE NO SUBIRLO!)
+*.tfstate
+*.tfstate.*
+
+# Archivos de bloqueo (opcional, pero a veces estorban en proyectos personales)
+.terraform.lock.hcl
+
+# Archivos de logs de errores
+crash.log
+
+# --- Variables ---
+# Por seguridad, es buena práctica no subir los .tfvars si tienen secretos.
+# En tu caso, "prod.tfvars" solo tiene la AMI y el ambiente, así que ES SEGURO.
+# Pero si tuvieras contraseñas ahí, deberías descomentar la siguiente línea:
+.tfvars
